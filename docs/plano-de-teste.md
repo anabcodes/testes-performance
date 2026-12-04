@@ -97,7 +97,7 @@ Cada iteração é um **novo visitante**: o Cache Manager é limpo a cada itera�
 
 **Pico**: as métricas são separadas em três janelas: **antes** (só a base), **durante** (salto + 60 s) e **depois** (de volta à base). Assim dá para ver o impacto e a recuperação.
 
-Os parâmetros ficam em [scripts/cenarios.env](../scripts/cenarios.env), que é a fonte única para os scripts e para o resumo.
+Os parâmetros ficam em [scripts/cenarios.conf](../scripts/cenarios.conf), que é a fonte única para os scripts e para o resumo.
 
 ## 7. Verificações em cada requisição
 

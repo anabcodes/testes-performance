@@ -17,7 +17,7 @@ const RES = path.join(RAIZ, 'resultados')
 const CRITERIOS = { p95: 800, erro: 1, ruptura: { p95: 2400, erro: 5 } }
 
 const env = Object.fromEntries(
-  fs.readFileSync(process.env.CENARIOS_ENV ? path.resolve(RAIZ, process.env.CENARIOS_ENV) : path.join(__dirname, 'cenarios.env'), 'utf8')
+  fs.readFileSync(process.env.CENARIOS_CONF ? path.resolve(RAIZ, process.env.CENARIOS_CONF) : path.join(__dirname, 'cenarios.conf'), 'utf8')
     .split(/\r?\n/)
     .filter((l) => /^[A-Z_]+=/.test(l))
     .map((l) => {

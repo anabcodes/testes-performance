@@ -20,6 +20,10 @@ on:
           - pico
           - todos
 
+# Só lê o repositório; os relatórios saem como artifact, que não precisa de permissão extra.
+permissions:
+  contents: read
+
 jobs:
   jmeter:
     runs-on: ubuntu-latest

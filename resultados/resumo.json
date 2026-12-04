@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T17:52:24.000Z",
+  "gerado_em": "2026-12-04T18:12:06.835Z",
   "ferramenta": "Apache JMeter 5.6.3 (Docker)",
   "alvo": "Build do portfólio em nginx (Docker, 1 CPU, 256 MB), espelho do GitHub Pages",
   "criterios": {

@@ -1,5 +1,5 @@
 # Experimento antes × depois: o mesmo alvo com os arquivos pré-comprimidos (gzip_static).
-# Uso: CENARIOS_ENV=... docker compose -f docker-compose.yml -f docker-compose.experimento.yml ...
+# Uso: CENARIOS_CONF=... docker compose -f docker-compose.yml -f docker-compose.experimento.yml ...
 # (o scripts/rodar.sh faz isso com: EXPERIMENTO=gzip-static scripts/rodar.sh estresse)
 services:
   alvo:

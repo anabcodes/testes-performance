@@ -9,8 +9,8 @@ $ErrorActionPreference = 'Stop'
 $Raiz = Split-Path $PSScriptRoot -Parent
 Set-Location $Raiz
 
-# Lê os parâmetros de scripts/cenarios.env (a mesma fonte do rodar.sh)
-$arquivoEnv = if ($env:CENARIOS_ENV) { $env:CENARIOS_ENV } else { 'scripts/cenarios.env' }
+# Lê os parâmetros de scripts/cenarios.conf (a mesma fonte do rodar.sh)
+$arquivoEnv = if ($env:CENARIOS_CONF) { $env:CENARIOS_CONF } else { 'scripts/cenarios.conf' }
 $P = @{}
 Get-Content $arquivoEnv | Where-Object { $_ -match '^[A-Z_]+=' } | ForEach-Object {
   $k, $v = $_ -split '=', 2

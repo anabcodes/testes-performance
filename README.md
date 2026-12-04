@@ -63,7 +63,7 @@ jmeter -n -t jmeter/plano.jmx -l resultados.jtl -e -o relatorio -Jusuarios=50 -J
 ```
 
 > [!NOTE]
-> Os parâmetros de cada cenário ficam em [scripts/cenarios.env](scripts/cenarios.env). O alvo é o build congelado em `alvo/site/`, a versão que estava no ar no dia do teste. Para testar uma versão nova do portfólio, rode `scripts/preparar-alvo.sh`.
+> Os parâmetros de cada cenário ficam em [scripts/cenarios.conf](scripts/cenarios.conf). O alvo é o build congelado em `alvo/site/`, a versão que estava no ar no dia do teste. Para testar uma versão nova do portfólio, rode `scripts/preparar-alvo.sh`.
 
 > [!IMPORTANT]
 > **Os números dependem da máquina.** O alvo é limitado a 1 CPU, mas um processador diferente muda a capacidade absoluta. O que deve se repetir é o **formato**: linear até a saturação da CPU, depois a vazão trava e o p95 dispara, e o gargalo some com `gzip_static`.

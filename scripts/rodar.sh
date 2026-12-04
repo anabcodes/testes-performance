@@ -6,7 +6,7 @@ export MSYS_NO_PATHCONV=1   # Git Bash no Windows: não converter /plano, /resul
 
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$RAIZ"
-source "${CENARIOS_ENV:-scripts/cenarios.env}"
+source "${CENARIOS_CONF:-scripts/cenarios.conf}"
 
 PAUSAS=(-Jpausa="$PAUSA" -Jpausa_var="$PAUSA_VAR")
 
