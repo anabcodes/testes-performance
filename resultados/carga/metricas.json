@@ -1,0 +1,68 @@
+{
+  "amostras": 9262,
+  "usuarios": 50,
+  "media_ms": 2,
+  "mediana_ms": 1,
+  "p90_ms": 7,
+  "p95_ms": 8,
+  "p99_ms": 8,
+  "max_ms": 13,
+  "vazao_rps": 38.6,
+  "erro_pct": 0,
+  "motivos_erro": {},
+  "cpu_alvo_media_pct": 7,
+  "cpu_alvo_max_pct": 11,
+  "janela_s": 240,
+  "por_requisicao": [
+    {
+      "label": "01 Página inicial",
+      "media_ms": 1,
+      "p95_ms": 1,
+      "erro_pct": 0
+    },
+    {
+      "label": "02 Bundle JS",
+      "media_ms": 7,
+      "p95_ms": 8,
+      "erro_pct": 0
+    },
+    {
+      "label": "03 Folha de estilo CSS",
+      "media_ms": 1,
+      "p95_ms": 1,
+      "erro_pct": 0
+    },
+    {
+      "label": "04 Projeto Milky Moo",
+      "media_ms": 1,
+      "p95_ms": 1,
+      "erro_pct": 0
+    },
+    {
+      "label": "05 Imagem: mapa de lojas (600 KB)",
+      "media_ms": 1,
+      "p95_ms": 2,
+      "erro_pct": 0
+    },
+    {
+      "label": "06 Imagem: formulário de contato (186 KB)",
+      "media_ms": 1,
+      "p95_ms": 1,
+      "erro_pct": 0
+    },
+    {
+      "label": "07 Projeto JMeter",
+      "media_ms": 1,
+      "p95_ms": 1,
+      "erro_pct": 0
+    }
+  ],
+  "conferencia": {
+    "amostras_jmeter": 10558,
+    "amostras_jtl": 10558,
+    "confere": true,
+    "jmeter_p95_ms_total": 8,
+    "jmeter_media_ms_total": 2,
+    "jmeter_erro_pct_total": 0
+  }
+}

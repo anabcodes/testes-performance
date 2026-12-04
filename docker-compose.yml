@@ -1,0 +1,32 @@
+# Ambiente de teste ("homologação" local):
+#   alvo   -> build do portfólio servido por nginx, com recursos limitados
+#   jmeter -> Apache JMeter 5.6.3 em modo não gráfico
+# Uso: scripts/rodar.ps1 <cenario>  (ou scripts/rodar.sh)
+services:
+  alvo:
+    build: ./alvo
+    container_name: perf-alvo
+    # Limite de recursos para simular um servidor modesto e conseguir achar o ponto de ruptura.
+    cpus: 1.0
+    mem_limit: 256m
+    ports:
+      - "127.0.0.1:8080:80"   # só nesta máquina, sem pedir liberação no firewall
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/portfolio-qa-anabraghim/"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
+
+  jmeter:
+    build: ./jmeter
+    image: perf-jmeter:5.6.3
+    container_name: perf-jmeter
+    depends_on:
+      alvo:
+        condition: service_healthy
+    environment:
+      JVM_ARGS: "-Xms1g -Xmx2g"
+    volumes:
+      - ./jmeter:/plano
+      - ./resultados:/resultados
+    profiles: ["teste"]

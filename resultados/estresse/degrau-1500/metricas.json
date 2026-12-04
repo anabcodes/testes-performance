@@ -1,0 +1,30 @@
+{
+  "degrau": 1500,
+  "amostras": 63304,
+  "usuarios": 1500,
+  "media_ms": 1560,
+  "mediana_ms": 1034,
+  "p90_ms": 2994,
+  "p95_ms": 5799,
+  "p99_ms": 10008,
+  "max_ms": 13115,
+  "vazao_rps": 524.2,
+  "erro_pct": 1.3,
+  "motivos_erro": {
+    "Non HTTP response code: java.net.SocketTimeoutException": 823
+  },
+  "cpu_alvo_media_pct": 97,
+  "cpu_alvo_max_pct": 104,
+  "janela_s": 121,
+  "vazao_esperada_rps": 1166.7,
+  "atende": false,
+  "rompeu": true,
+  "conferencia": {
+    "amostras_jmeter": 76192,
+    "amostras_jtl": 76192,
+    "confere": true,
+    "jmeter_p95_ms_total": 5100,
+    "jmeter_media_ms_total": 1457,
+    "jmeter_erro_pct_total": 1.49
+  }
+}

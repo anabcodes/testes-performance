@@ -1,0 +1,28 @@
+{
+  "degrau": 100,
+  "amostras": 9302,
+  "usuarios": 100,
+  "media_ms": 2,
+  "mediana_ms": 1,
+  "p90_ms": 7,
+  "p95_ms": 8,
+  "p99_ms": 8,
+  "max_ms": 14,
+  "vazao_rps": 77.6,
+  "erro_pct": 0,
+  "motivos_erro": {},
+  "cpu_alvo_media_pct": 11,
+  "cpu_alvo_max_pct": 15,
+  "janela_s": 120,
+  "vazao_esperada_rps": 77.8,
+  "atende": true,
+  "rompeu": false,
+  "conferencia": {
+    "amostras_jmeter": 10664,
+    "amostras_jtl": 10664,
+    "confere": true,
+    "jmeter_p95_ms_total": 8,
+    "jmeter_media_ms_total": 2,
+    "jmeter_erro_pct_total": 0
+  }
+}

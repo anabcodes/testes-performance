@@ -1,0 +1,48 @@
+{
+  "requisicoes": [
+    {
+      "label": "01 Página inicial",
+      "codigo": "200",
+      "ms": 360,
+      "ok": true
+    },
+    {
+      "label": "02 Bundle JS",
+      "codigo": "200",
+      "ms": 113,
+      "ok": true
+    },
+    {
+      "label": "03 Folha de estilo CSS",
+      "codigo": "200",
+      "ms": 31,
+      "ok": true
+    },
+    {
+      "label": "04 Projeto Milky Moo",
+      "codigo": "404",
+      "ms": 36,
+      "ok": true
+    },
+    {
+      "label": "05 Imagem: mapa de lojas (600 KB)",
+      "codigo": "200",
+      "ms": 191,
+      "ok": true
+    },
+    {
+      "label": "06 Imagem: formulário de contato (186 KB)",
+      "codigo": "200",
+      "ms": 56,
+      "ok": true
+    },
+    {
+      "label": "07 Projeto JMeter",
+      "codigo": "404",
+      "ms": 33,
+      "ok": true
+    }
+  ],
+  "erro_pct": 0,
+  "data": "2026-12-04"
+}

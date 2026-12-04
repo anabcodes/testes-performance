@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Resumo do teste de performance do portfólio</title>
+<desc id="d">Carga com 50 usuários: p95 8 ms, 38.6 req/s, 0% de erros (atendeu). Estresse: atende o critério até 800 usuários e degrada a partir de 1000. p95 por degrau: 100 usuários 8 ms; 200 usuários 8 ms; 400 usuários 8 ms; 600 usuários 7 ms; 800 usuários 278 ms; 1000 usuários 1699 ms; 1200 usuários 2301 ms; 1500 usuários 5799 ms. Pico de 50 para 550 usuários: p95 7 ms e 0% de erros durante o pico. Experimento com arquivos pré-comprimidos (gzip_static): p95 por degrau 800 usuários 2 ms; 1000 usuários 2 ms; 1200 usuários 2 ms; 1500 usuários 2 ms.</desc>
+<rect width="960" height="560" rx="14" fill="#f8fafc"/>
+<rect x="16" y="16" width="928" height="64" rx="10" fill="#064e3b"/>
+<text x="36" y="46" font-size="20" font-weight="700" fill="#d9f99d">Carga, estresse e pico · portfólio QA</text>
+<text x="36" y="67" font-size="13" fill="#d9f99d" opacity=".85">Apache JMeter 5.6.3 · alvo: build do portfólio em nginx (1 CPU, 256 MB) · 04/12/2026</text>
+<rect x="16" y="96" width="220" height="104" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="34" y="122" font-size="13" fill="#475569">Carga · p95</text>
+<text x="34" y="156" font-size="26" font-weight="700" fill="#0f172a">8 ms</text>
+<text x="34" y="182" font-size="12" fill="#475569">50 usuários · limite 800 ms</text>
+<circle cx="212" cy="118" r="7" fill="#0b7a55"/>
+<text x="212" y="122" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">✓</text>
+<rect x="252" y="96" width="220" height="104" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="270" y="122" font-size="13" fill="#475569">Carga · vazão</text>
+<text x="270" y="156" font-size="26" font-weight="700" fill="#0f172a">38,6 req/s</text>
+<text x="270" y="182" font-size="12" fill="#475569">mínimo 35 req/s · erros 0%</text>
+<circle cx="448" cy="118" r="7" fill="#0b7a55"/>
+<text x="448" y="122" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">✓</text>
+<rect x="488" y="96" width="220" height="104" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="506" y="122" font-size="13" fill="#475569">Capacidade</text>
+<text x="506" y="156" font-size="26" font-weight="700" fill="#0f172a">800 usuários</text>
+<text x="506" y="182" font-size="12" fill="#475569">degrada a partir de 1.000</text>
+<circle cx="684" cy="118" r="7" fill="#0b7a55"/>
+<text x="684" y="122" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">✓</text>
+<rect x="724" y="96" width="220" height="104" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="742" y="122" font-size="13" fill="#475569">Pico · 50 → 550</text>
+<text x="742" y="156" font-size="26" font-weight="700" fill="#0f172a">7 ms</text>
+<text x="742" y="182" font-size="12" fill="#475569">p95 no pico · erros 0%</text>
+<circle cx="920" cy="118" r="7" fill="#0b7a55"/>
+<text x="920" y="122" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">✓</text>
+<rect x="16" y="216" width="928" height="328" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="36" y="246" font-size="15" font-weight="600" fill="#0f172a">Tempo de resposta (p95) × usuários · estresse</text>
+<circle cx="578" cy="241" r="5" fill="#0b7a55"/><text x="588" y="245" font-size="12" fill="#475569">compressão a cada requisição</text>
+<rect x="763" y="236" width="10" height="10" rx="2" fill="#2563eb"/><text x="778" y="245" font-size="12" fill="#475569">pré-comprimido (gzip_static)</text>
+<line x1="92" y1="486" x2="904" y2="486" stroke="#e2e8f0" stroke-width="1"/>
+<text x="84" y="490" font-size="11" text-anchor="end" fill="#475569">0 ms</text>
+<line x1="92" y1="420.78499427801034" x2="904" y2="420.78499427801034" stroke="#e2e8f0" stroke-width="1"/>
+<text x="84" y="424.78499427801034" font-size="11" text-anchor="end" fill="#475569">2.000 ms</text>
+<line x1="92" y1="355.56998855602063" x2="904" y2="355.56998855602063" stroke="#e2e8f0" stroke-width="1"/>
+<text x="84" y="359.56998855602063" font-size="11" text-anchor="end" fill="#475569">4.000 ms</text>
+<line x1="92" y1="290.354982834031" x2="904" y2="290.354982834031" stroke="#e2e8f0" stroke-width="1"/>
+<text x="84" y="294.354982834031" font-size="11" text-anchor="end" fill="#475569">6.000 ms</text>
+<text x="146.13333333333333" y="506" font-size="11" text-anchor="middle" fill="#475569">100</text>
+<text x="200.26666666666665" y="506" font-size="11" text-anchor="middle" fill="#475569">200</text>
+<text x="308.5333333333333" y="506" font-size="11" text-anchor="middle" fill="#475569">400</text>
+<text x="416.8" y="506" font-size="11" text-anchor="middle" fill="#475569">600</text>
+<text x="525.0666666666666" y="506" font-size="11" text-anchor="middle" fill="#475569">800</text>
+<text x="633.3333333333333" y="506" font-size="11" text-anchor="middle" fill="#475569">1.000</text>
+<text x="741.6" y="506" font-size="11" text-anchor="middle" fill="#475569">1.200</text>
+<text x="904" y="506" font-size="11" text-anchor="middle" fill="#475569">1.500</text>
+<text x="904" y="524" font-size="11" text-anchor="end" fill="#475569">usuários →</text>
+<line x1="92" y1="459.9139977112041" x2="904" y2="459.9139977112041" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="100" y="453.9139977112041" font-size="12" fill="#0f172a">limite p95 · 800 ms</text>
+<line x1="633.3333333333333" y1="266" x2="633.3333333333333" y2="486" stroke="#475569" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="625.3333333333333" y="278" font-size="12" text-anchor="end" fill="#0f172a">ponto de degradação · 1.000 usuários</text>
+<polyline points="146.13333333333333,485.739139977112 200.26666666666665,485.739139977112 308.5333333333333,485.739139977112 416.8,485.77174747997304 525.0666666666666,476.9351142046434 633.3333333333333,430.59985263916974 741.6,410.9701359168509 904,296.9090909090909" fill="none" stroke="#0b7a55" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="146.13333333333333" cy="485.739139977112" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>100 usuários: p95 8 ms</title></circle>
+<circle cx="200.26666666666665" cy="485.739139977112" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>200 usuários: p95 8 ms</title></circle>
+<circle cx="308.5333333333333" cy="485.739139977112" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>400 usuários: p95 8 ms</title></circle>
+<circle cx="416.8" cy="485.77174747997304" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>600 usuários: p95 7 ms</title></circle>
+<circle cx="525.0666666666666" cy="476.9351142046434" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>800 usuários: p95 278 ms</title></circle>
+<circle cx="633.3333333333333" cy="430.59985263916974" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>1.000 usuários: p95 1.699 ms (fora do critério)</title></circle>
+<circle cx="741.6" cy="410.9701359168509" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>1.200 usuários: p95 2.301 ms (fora do critério)</title></circle>
+<circle cx="904" cy="296.9090909090909" r="5" fill="#0b7a55" stroke="#ffffff" stroke-width="2"><title>1.500 usuários: p95 5.799 ms (fora do critério)</title></circle>
+<polyline points="525.0666666666666,485.934784994278 633.3333333333333,485.934784994278 741.6,485.934784994278 904,485.934784994278" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<rect x="520.0666666666666" y="480.934784994278" width="10" height="10" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="2"><title>800 usuários com gzip_static: p95 2 ms</title></rect>
+<rect x="628.3333333333333" y="480.934784994278" width="10" height="10" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="2"><title>1.000 usuários com gzip_static: p95 2 ms</title></rect>
+<rect x="736.6" y="480.934784994278" width="10" height="10" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="2"><title>1.200 usuários com gzip_static: p95 2 ms</title></rect>
+<rect x="899" y="480.934784994278" width="10" height="10" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="2"><title>1.500 usuários com gzip_static: p95 2 ms</title></rect>
+<text x="894" y="473.934784994278" font-size="12" font-weight="600" text-anchor="end" fill="#0f172a">2 ms com gzip_static</text>
+<text x="894" y="286.9090909090909" font-size="12" font-weight="600" text-anchor="end" fill="#0f172a">5.799 ms</text>
+</svg>

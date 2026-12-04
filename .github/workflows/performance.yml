@@ -1,0 +1,50 @@
+name: Performance (JMeter)
+
+# Só roda manualmente. O alvo é um nginx local dentro do próprio runner,
+# então nenhum cenário gera carga no GitHub Pages; produção recebe só o smoke
+# (1 usuário, 7 requisições).
+# Observação: os runners do GitHub têm CPU diferente da máquina onde os
+# números oficiais foram medidos. Use para conferir o plano, não para comparar
+# números com o relatório.
+on:
+  workflow_dispatch:
+    inputs:
+      cenario:
+        description: Cenário
+        type: choice
+        default: carga
+        options:
+          - smoke-producao
+          - carga
+          - estresse
+          - pico
+          - todos
+
+jobs:
+  jmeter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rodar o cenário
+        run: bash scripts/rodar.sh ${{ inputs.cenario }}
+
+      - name: Resumo no job
+        if: always()
+        run: cat resultados/resumo.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Publicar relatórios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-${{ inputs.cenario }}
+          path: |
+            resultados/
+            dashboard/

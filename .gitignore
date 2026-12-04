@@ -1,0 +1,22 @@
+# Resultados brutos do JMeter (grandes; o resumo e o statistics.json ficam versionados)
+*.jtl
+jmeter.log
+resultados/**/relatorio/*
+!resultados/**/relatorio/statistics.json
+!resultados/carga/relatorio/**
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.idea/
+.vscode/
+
+# Arquivos temporários do Office
+~$*
+*.tmp
+
+# Anotações locais
+agent.md
